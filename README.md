@@ -143,7 +143,7 @@
   </picture>
 </p>
 
-<p align="center"> <img width="1000" src="https://github-activity-graph.luckylinux.dev/graph?username=mnhtrs&theme=vue&line=ed4a7c&point=45994a&area=true&hide_border=true" alt="MTris's Github Graph" /> </p>
+<p align="center"> <img width="1000" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mnhtrs&theme=vue&line=ed4a7c&point=45994a&area=true&hide_border=true" alt="MTris's Github Graph" /> </p>
 <br/>
 
 <!--
